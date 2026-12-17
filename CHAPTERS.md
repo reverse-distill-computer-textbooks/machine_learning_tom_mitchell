@@ -1,0 +1,18 @@
+# Chapter index
+
+- [Start here](docs/start.md)
+- [1 · Framing a learning problem](docs/01.md)
+- [2 · Concepts as ordered hypotheses](docs/02.md)
+- [3 · Growing decision trees](docs/03.md)
+- [4 · Networks of trainable units](docs/04.md)
+- [5 Evaluating Hypotheses](docs/05.md)
+- [6 Bayesian Learning](docs/06.md)
+- [7 Computational Learning Theory](docs/07.md)
+- [8 Instance-Based Learning](docs/08.md)
+- [9. Genetic Algorithms](docs/09.md)
+- [10. Learning Sets of Rules](docs/10.md)
+- [11. Analytical Learning](docs/11.md)
+- [12. Combining Inductive and Analytical Learning](docs/12.md)
+- [13. Reinforcement Learning](docs/13.md)
+- [Appendix: Reading the notation](docs/app-a.md)
+- [Sources and edition notes](docs/references.md)

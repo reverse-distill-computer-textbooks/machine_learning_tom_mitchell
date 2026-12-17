@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Start here",
+    "file": "docs/start.md"
+  },
+  {
+    "title": "1 · Framing a learning problem",
+    "file": "docs/01.md"
+  },
+  {
+    "title": "2 · Concepts as ordered hypotheses",
+    "file": "docs/02.md"
+  },
+  {
+    "title": "3 · Growing decision trees",
+    "file": "docs/03.md"
+  },
+  {
+    "title": "4 · Networks of trainable units",
+    "file": "docs/04.md"
+  },
+  {
+    "title": "5 Evaluating Hypotheses",
+    "file": "docs/05.md"
+  },
+  {
+    "title": "6 Bayesian Learning",
+    "file": "docs/06.md"
+  },
+  {
+    "title": "7 Computational Learning Theory",
+    "file": "docs/07.md"
+  },
+  {
+    "title": "8 Instance-Based Learning",
+    "file": "docs/08.md"
+  },
+  {
+    "title": "9. Genetic Algorithms",
+    "file": "docs/09.md"
+  },
+  {
+    "title": "10. Learning Sets of Rules",
+    "file": "docs/10.md"
+  },
+  {
+    "title": "11. Analytical Learning",
+    "file": "docs/11.md"
+  },
+  {
+    "title": "12. Combining Inductive and Analytical Learning",
+    "file": "docs/12.md"
+  },
+  {
+    "title": "13. Reinforcement Learning",
+    "file": "docs/13.md"
+  },
+  {
+    "title": "Appendix: Reading the notation",
+    "file": "docs/app-a.md"
+  },
+  {
+    "title": "Sources and edition notes",
+    "file": "docs/references.md"
+  }
+]
